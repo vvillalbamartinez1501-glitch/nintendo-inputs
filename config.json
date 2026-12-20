@@ -1,0 +1,7 @@
+{
+  "interval_min_s": 120,
+  "interval_max_s": 240,
+  "movement_ms": 180,
+  "intensity_pct": 35,
+  "pause_ms": 250
+}

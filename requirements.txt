@@ -1,0 +1,3 @@
+# joycontrol aún utiliza pkg_resources.
+setuptools==80.9.0; sys_platform == "linux"
+joycontrol @ git+https://github.com/mart1nro/joycontrol.git@18a09da1a04306534ff9e1df8a1a69c0192a3244 ; sys_platform == "linux"
